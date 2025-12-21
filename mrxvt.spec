@@ -6,6 +6,11 @@ Source0:	%{name}-%{version}.tar.bz2
 License:	GPLv2
 Group:		Terminals
 Url:		https://materm.sourceforge.net
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(ice)
 BuildRequires:	pkgconfig(sm)
 BuildRequires:	pkgconfig(x11)
