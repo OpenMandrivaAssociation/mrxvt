@@ -1,11 +1,11 @@
 Summary:	A multi-tabbed X terminal emulator based on rxvt
 Name:		mrxvt
 Version:	0.5.4
-Release:	6
+Release:	7
 Source0:	%{name}-%{version}.tar.bz2
 License:	GPLv2
 Group:		Terminals
-Url:		https://materm.sourceforge.net
+Url:		https://materm.sourceforge.net/
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
